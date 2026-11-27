@@ -6,7 +6,7 @@
 
 Entry for [black-friday-deal-finder-01](https://make.fun/bounty/black-friday-deal-finder-01) on make.fun.
 
-A static deal-finder site of real Black Friday and Cyber Monday 2026 deals, found and checked by hand on Friday 27 November 2026. 26 deals across 12 categories — audio, TVs, laptops, wearables, tablets, smart home, home, kitchen, gaming, fashion, toys and streaming — each with its product, store, store link, sale price, usual price, discount, check time and source.
+A static deal-finder site of real Black Friday and Cyber Monday 2026 deals, found and checked by hand on Friday 27 November 2026. 75 deals across 15 categories — audio, TVs, laptops, wearables, tablets, smart home, home, kitchen, gaming, fashion, toys, streaming, accessories, tools and appliances — each with its product, store, store link, sale price, usual price, discount, check time and source. Total savings $12,897.29; 32 deals at 50% off or more, deepest cut 81%.
 
 Every deal carries an honest verdict: 50% off or more is a hot deal, 30% or more a good deal, 15% or more a decent saving, and under 5% is not really a deal. The board says so plainly even when the cut is small — see the Apple TV 4K, $10 off a $299 list price.
 
@@ -27,4 +27,4 @@ Four real renders of the site in `screenshots/`: the board on desktop, one deal 
 
 ## How the deals were checked
 
-Each price was read from the store's own sale or a deals source that reported the store's price on 27 November 2026 — 9to5Toys deal coverage, Best Buy's 17 November Black Friday release, Yahoo Shopping's Black Friday live blog, Tom's Guide live deal blogs, 9to5Google deals and Nintendo's Black Friday page. The check time and source sit on every deal. Prices move during a sale; the board tells shoppers to confirm the live price at the store before buying.
+Each price was read from the store's own sale or a deals source that reported the store's price on 27 November 2026 — 9to5Toys deal coverage (including the Amazon and Best Buy main-event posts of 27 November), Best Buy's 17 November Black Friday release, Yahoo Shopping's Black Friday live blog, Tom's Guide live deal blogs and streaming deals, 9to5Google deals, Nintendo's Black Friday page, dealnews Walmart and Target Black Friday pages, Target's Black Friday ad coverage (clarkdeals, passionforsavings, mamacheaps), Best Buy coverage (hmjournal), Walmart prices (digitalcitizen) and the Tom's Guide / TechRadar trackers quoted by theworlddata.com. The first 26 deals were checked at 07:00 UTC; a second round of 49 deals was checked at 14:00 UTC the same day. The check time and source sit on every deal. Prices move during a sale; the board tells shoppers to confirm the live price at the store before buying.

@@ -29,6 +29,19 @@ a:hover { text-decoration: underline; }
 .stats { margin: 0 0 4px; font-size: 15px; }
 .stats strong { color: #0d3b2e; }
 
+/* Biggest drops strip */
+
+.topdrops { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 12px 0 2px; }
+.topdrops-label { font-size: 12px; font-weight: 800; letter-spacing: 0.6px; text-transform: uppercase; color: #c1121f; }
+.topdrop {
+  background: #fff; border: 1px solid #ddd6c4; border-radius: 8px; padding: 6px 10px;
+  font-size: 13px; line-height: 1.35; text-decoration: none; color: #1c1c1c; max-width: 250px;
+}
+.topdrop strong { display: block; font-size: 13px; }
+.topdrop span { color: #0d5c36; font-weight: 700; }
+.topdrop s { color: #888; font-weight: 400; }
+.topdrop:hover { border-color: #0b5d3b; }
+
 /* Filters */
 
 .filters { background: #fff; border: 1px solid #ddd6c4; border-radius: 10px; padding: 14px 16px; margin: 16px 0 10px; }

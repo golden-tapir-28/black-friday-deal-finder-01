@@ -54,10 +54,17 @@ function filterBar(filters) {
 export function dealList(shown, total, filters) {
   const totalSaved = deals.reduce((sum, d) => sum + dollarsSaved(d), 0);
   const best = Math.max(...deals.map((d) => discountPercent(d)));
+  const top = [...deals]
+    .sort((a, b) => discountPercent(b) - discountPercent(a) || dollarsSaved(b) - dollarsSaved(a))
+    .slice(0, 5);
   return `<section class="hero">
   <h1>Black Friday deals, checked today</h1>
   <p class="lede">Real Black Friday and Cyber Monday prices, found and checked by hand on Friday 27 November 2026. Every deal names its store, its sale price, its usual price, when it was checked and where it was read — and says honestly whether the cut is really a deal.</p>
-  <p class="stats"><strong>${total} deals on this board</strong> · <strong>${formatUsd(totalSaved)} total savings</strong> · <strong>up to ${best}% off</strong></p>
+  <p class="stats"><strong>${total} deals on this board</strong> · <strong>${CATEGORIES.length} categories</strong> · <strong>${storeNames(deals).length} stores</strong> · <strong>${formatUsd(totalSaved)} total savings</strong> · <strong>up to ${best}% off</strong></p>
+  <div class="topdrops" aria-label="Biggest drops">
+    <span class="topdrops-label">Biggest drops</span>
+    ${top.map((d) => `<a class="topdrop" href="#/deal/${encodeURIComponent(d.id)}"><strong>${escape(d.title)}</strong><span>${discountPercent(d)}% off · ${formatUsd(d.price)} <s>${formatUsd(d.was)}</s></span></a>`).join("")}
+  </div>
 </section>
 ${filterBar(filters)}
 <p class="count" id="count">Showing ${shown.length} of ${total} deals</p>
