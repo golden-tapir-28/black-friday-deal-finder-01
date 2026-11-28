@@ -59,7 +59,7 @@ export function dealList(shown, total, filters) {
     .slice(0, 5);
   return `<section class="hero">
   <h1>Black Friday deals, checked today</h1>
-  <p class="lede">Real Black Friday and Cyber Monday prices, found and checked by hand on Friday 27 November 2026. Every deal names its store, its sale price, its usual price, when it was checked and where it was read — and says honestly whether the cut is really a deal.</p>
+  <p class="lede">Real Black Friday and Cyber Monday prices, found and checked by hand on 27–28 November 2026. Every deal names its store, its sale price, its usual price, when it was checked and where it was read — and says honestly whether the cut is really a deal.</p>
   <p class="stats"><strong>${total} deals on this board</strong> · <strong>${CATEGORIES.length} categories</strong> · <strong>${storeNames(deals).length} stores</strong> · <strong>${formatUsd(totalSaved)} total savings</strong> · <strong>up to ${best}% off</strong></p>
   <div class="topdrops" aria-label="Biggest drops">
     <span class="topdrops-label">Biggest drops</span>
@@ -71,7 +71,7 @@ ${filterBar(filters)}
 <div class="grid">${shown.map(dealCard).join("") || '<p class="empty">No deal matches those filters. Loosen the search or pick another category.</p>'}</div>
 <section class="method">
   <h2>How we check a deal</h2>
-  <p>Each price was read from the store's own sale or a deals source that reported the store's price on 27 November 2026, and the board shows the check time and the source on every deal. The verdict reads the discount against the store's usual price: 50% or more is a hot deal, 30% or more a good deal, 15% or more a decent saving, and under 5% is not really a deal. Percentages can mislead when a store inflates the usual price, so a deal that is only a few dollars off says so plainly — see the Apple TV 4K on this board. Prices move during a sale; always confirm the live price at the store before you buy.</p>
+  <p>Each price was read from the store's own sale or a deals source that reported the store's price on 27–28 November 2026, and the board shows the check time and the source on every deal. The verdict reads the discount against the store's usual price: 50% or more is a hot deal, 30% or more a good deal, 15% or more a decent saving, and under 5% is not really a deal. Percentages can mislead when a store inflates the usual price, so a deal that is only a few dollars off says so plainly — see the Apple TV 4K on this board. Prices move during a sale; always confirm the live price at the store before you buy.</p>
 </section>`;
 }
 
